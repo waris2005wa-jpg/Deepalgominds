@@ -1,7 +1,7 @@
 # Find tha Maximum/Largest Element in Array?
 # Via Indexing
 
-arr = [2 , 8 , 10 , 4 , 7 , 20 , 100 , 30 , 50]
+arr = [2 , 8 , 10 , 4 , 7 , 20 , 100 , 30 , 50 , 60]
 
 largest = arr[0]
 
